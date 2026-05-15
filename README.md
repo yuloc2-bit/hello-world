@@ -9,7 +9,7 @@ python greet.py
 python greet.py --name Alice
 ```
 
-## Runing the tests
+## Running the tests
 
 ```bash
 python -m pytest
